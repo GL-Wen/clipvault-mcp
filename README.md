@@ -1,5 +1,7 @@
 # ClipVault MCP — 7-Platform URL-to-Markdown Reader & Personal Knowledge Vault
 
+[![ClipVault MCP connector](https://glama.ai/mcp/connectors/cc.antmoo.vault/clip-vault/badges/score.svg)](https://glama.ai/mcp/connectors/cc.antmoo.vault/clip-vault)
+
 **ClipVault** ([vault.antmoo.cc](https://vault.antmoo.cc)) turns any YouTube video, WeChat MP article, Xiaohongshu note, Bilibili video (`b23.tv` supported), Douyin video, Reddit thread, X post, or web page into clean Obsidian-ready YAML Markdown — archived permanently with **SQLite FTS5** search and a **personal Streamable HTTP MCP server** for Claude Desktop, Cursor, and Antigravity.
 
 > **Try live with zero login (6 free/day):** [https://vault.antmoo.cc](https://vault.antmoo.cc)  
