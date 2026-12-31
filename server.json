@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "cc.antmoo.vault/clipvault",
+  "title": "ClipVault — 7-Platform Markdown Archive & Personal MCP",
+  "version": "0.2.0",
+  "description": "Permanent 7-platform URL-to-Markdown archive (YouTube captions, WeChat MP, Xiaohongshu, Douyin, Bilibili, Reddit, X, web) with SQLite FTS5 search and personal MCP tools.",
+  "websiteUrl": "https://vault.antmoo.cc/",
+  "repository": {
+    "url": "https://github.com/GL-Wen/clipvault-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://vault.antmoo.cc/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <token> from https://vault.antmoo.cc/app",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "clipvault-mcp",
+  "version": "0.2.0",
+  "description": "MCP server & stdio bridge for ClipVault — 7-platform URL-to-Markdown archive (YouTube, WeChat, Xiaohongshu, Bilibili, Douyin, Reddit, X) with SQLite FTS5 search & Obsidian export.",
+  "type": "module",
+  "bin": {
+    "clipvault-mcp": "./index.mjs"
+  },
+  "homepage": "https://vault.antmoo.cc",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GL-Wen/clipvault-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "obsidian",
+    "markdown",
+    "claude",
+    "cursor",
+    "youtube-transcript",
+    "wechat",
+    "xiaohongshu",
+    "bilibili"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
